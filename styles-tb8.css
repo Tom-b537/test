@@ -1,0 +1,258 @@
+/** Common Styles */
+
+body {
+	margin: 20px 0 0 0;
+    margin: 20px 0 0 0;
+	padding: 0;
+	background: #4A4A4A; /** screen area */
+    background: white;
+	line-height: 1.6em;
+	text-align: justify;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #000000;
+    border: none;
+}
+
+ul {
+	margin-left: 10px;
+	padding-left: 0px;
+	list-style-type: none;
+}
+
+a {
+	color: #0193DE;
+}
+a:hover {
+	text-decoration: none;
+}
+
+/** HEADER */
+#header {
+	width: 960px;
+	height: 180px;
+	margin: 0px auto;
+	background: url(./images/ban-sized2.jpg) no-repeat left top;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+    border: 1px black solid;
+    border-style: solid solid none solid;  
+    border-radius: 20px 20px 0px 0px;
+}
+#site-name {
+width: 230px;
+margin: -10px 0 0 720px;
+text-align: center;
+line-height: 1.0;
+border: none;
+}
+#header p {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 35px;
+	color: #000000;
+    text-align: center;
+}
+#header h1 {
+	text-align: center;
+	margin: 0px;
+	padding: 100px 70px 0px 0px;
+	text-transform: uppercase;
+	font-size: 42px;
+	color: #000000;
+}
+.h-inLine1 {
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+}
+.h-inLine2 {
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+}
+
+#menu {
+	width: 960px;
+	height: 30px;
+    background: grey;
+	margin: 0px auto;
+    border-width: 1px;
+    border-style: solid solid solid solid;
+}
+#menu ul {
+	float: right;
+	margin: 0px 0px 0px 0px;
+	padding: 0px;
+	background: grey;
+	list-style: none;
+}
+
+#menu li {
+	display: inline;
+}
+
+#menu a {
+	display: block;
+	float: left;
+	margin-right: 3px;
+	padding: 5px 20px;
+	text-transform: uppercase;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 11px;
+	color: #FFFFFF;
+}
+
+#menu a:hover {
+	color: blue;
+}
+
+/** CONTENT */
+#content-wrap {
+	width: 960px;
+	margin: 0 auto;
+    background: #A2FFA9; /** full site area */
+	border: 1px  solid;  /** changed since send to Simon */
+}
+#content {
+	width: 920px; /** was 890 */
+	margin: 0px auto;
+	padding-top: 0px;
+    background: #A2FFA9; /** text and image area */
+    border: 0px  dotted;
+}
+#columnAB {
+	float: left;
+	width: 916px; /** was 860 */
+	background: #A2FFA9; /** single wide column area */
+     border: 0px  dotted;
+}
+#columnAB h1 {
+	padding: 3px 0 2px 20px;
+	background: #101010;
+	border: 1px #929291 solid;
+	text-transform: none;
+    color: #FFFFFF;
+	font-size: 20px;
+	font-weight: bold;
+    margin-left: 0px
+}
+#columnAB h2 {
+    padding: 3px 0 3px 20px;
+    background: #D6ADFF;
+	font-family: "Times New Roman", Times, serif;
+    font-size: 22px;
+    border-bottom: 1px solid ;
+    border-top: 1px solid ;
+	font-weight: bold;
+    margin:0 0 -2px 0;
+}
+
+h3 {
+	padding: 2px 0 2px 30px;
+    border-top: 1px solid ;
+    border-bottom: 1px solid ;
+	text-transform: none;
+    color: black;
+	font-size: 18px;
+	font-weight: bold;
+}
+h4 {
+	padding: 2px 0 2px 5px;
+    text-decoration: underline;
+    color: black;
+	font-size: 16px;
+	font-weight: bold;
+}
+/** max header is 6 */
+h5{
+	padding: 10px 0 10px 30px;
+	background: yellow; /** just to test */
+	/** border: 1px #929291 solid; */
+    text-align: center;
+	font-size: 50px;
+	font-weight: bold;
+    color: black;
+    line-height: 1.5em;
+}
+h6 {
+	padding: 10px 0 10px 30px;
+	background: lightblue; /** just to test */
+	/** border: 1px #929291 solid; */
+	text-align: center;
+	font-size: 30px;
+	font-weight: bold;
+    color: black;
+    line-height: 1.5em;
+}
+/** my version of fig */
+figure {
+  display: block;
+  margin: 10px 5px 5px 5px
+}
+/** class="center"https://www.w3schools.com/css/css_tooltip.asp */
+.tooltip {
+    position: relative;
+    display: inline-block;
+    background-color: white; /** the offer colour */
+    border-radius:3px;
+    border:medium;
+    font-style: normal;
+    text-decoration:none;
+    padding:0px 3px 0 3px;
+}
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 300px;
+    background-color: #CFF5A3; /** the text background colour */
+    color: #000000;
+    text-align: left;
+    padding: 5px;
+    border: 1px solid;
+   /** Position the tooltip */
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    margin-left: -40px;
+}
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+/** FOOTER */
+#footer {
+	width: 960px;
+	height: 50px;
+	margin: 0px auto;
+	background: #ff80c0;
+	border-top: 2px solid #4A4A4A;
+	font-size: 11px;
+	color: #000000;
+    border: 1px #0000FF solid;
+}
+
+#footer p {
+	margin: 0;
+	padding: 5px 10px;
+}
+#footer .copyright {
+	float: left;
+	margin: 30px 0px 0px 50px;
+	padding-left: 20px;
+	text-align: center;
+}
+#footer .links {
+	float: right;
+	margin: 30px 50px 0px 0px;
+	padding-right: 20px;
+	text-align: center;
+}
+#footer .css {
+	padding-left: 20px;
+}
+#footer .xhtml {
+	padding-left: 20px;
+}
+#footer a {
+}
